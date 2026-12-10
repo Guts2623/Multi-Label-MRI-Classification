@@ -8,7 +8,7 @@ The dataset consists of 20,000 64x64 pixels MRI images as follows:
 5,000 for testing
 
 Below is shown a representation of how these images look like:
-!(/home/ciprian/Master/An 2/Deep Learning/Project/example.png) 
+![](/home/ciprian/Master/An 2/Deep Learning/Project/example.png) 
 
 The labels above the image indicate the classes in which the corresponding MRI image belongs. There are no further explanations on what these classes represent. 
 
